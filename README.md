@@ -1,15 +1,15 @@
 # Beleza em Números
 
 
-![Share por marca em categoria simulada](imagem-share.png)
+![Participação por marca em categoria simulada](grafico-participacao.png)
 
-Leitura de participação de mercado por categoria e marca, do dado bruto ao insight de reunião.
+Estudo pessoal de participação de marcas em beleza, moda e casa, com dados simulados.
 
 > Dados públicos/simulados para demonstração do método. Nenhum dado interno de empresa.
 
 ## Problema
 
-Quem está ganhando e quem está perdendo share, em quais categorias, e o que explica o movimento: preço, sortimento ou presença?
+Quais marcas ganharam espaço nas categorias simuladas e o que pode explicar esse movimento?
 
 ## Método
 
@@ -18,7 +18,7 @@ Quem está ganhando e quem está perdendo share, em quais categorias, e o que ex
 3. **Dashboard** . Looker Studio/Power BI com filtros por categoria, marca e período
 4. **Insight** . uma frase por gráfico: o que mudou, por quê e o que decidir
 
-## Exemplo de consulta (share por marca e mês)
+## Exemplo de consulta, participação por marca e mês
 
 ```sql
 SELECT
@@ -27,10 +27,10 @@ SELECT
   marca,
   SUM(vendas) AS vendas_marca,
   SUM(SUM(vendas)) OVER (PARTITION BY mes, categoria) AS vendas_categoria,
-  SUM(vendas) / SUM(SUM(vendas)) OVER (PARTITION BY mes, categoria) AS share
+  SUM(vendas) / SUM(SUM(vendas)) OVER (PARTITION BY mes, categoria) AS participacao
 FROM base_mercado_simulada
 GROUP BY mes, categoria, marca
-ORDER BY mes, categoria, share DESC;
+ORDER BY mes, categoria, participacao DESC;
 ```
 
 ## O que este projeto demonstra
@@ -41,7 +41,7 @@ SQL analítico · window functions · modelagem de base · dashboards · storyte
 
 Base: `dados-simulados.csv` . 6 meses × 3 categorias (Beleza e Cuidados, Moda Feminina, Casa e Decoração) × 5 marcas. Categorias propositalmente distantes de qualquer empregador: o objetivo é demonstrar método, não reproduzir contexto interno. Consultas em `consultas.sql`.
 
-| Marca | Variação de share jul→dez |
+| Marca | Variação jul a dez |
 |---|---|
 | Marca A | **+4,39 p.p.** |
 | Marca C | +2,78 p.p. |
@@ -49,9 +49,9 @@ Base: `dados-simulados.csv` . 6 meses × 3 categorias (Beleza e Cuidados, Moda F
 | Marca D | −2,21 p.p. |
 | Marca B | **−3,57 p.p.** |
 
-**Insight:** o mercado está concentrando . A e C ganham juntas 7,17 p.p., quase tudo vindo de B. A pergunta de reunião deixa de ser “quem ganhou?” e vira “o que A e C fizeram em preço e sortimento que B não fez?”.
+**Leitura:** A e C ganham juntas 7,17 pontos percentuais, quase tudo vindo de B. Vale olhar o que A e C fizeram de diferente em preço e variedade de produtos.
 
-**Limitação:** dados simulados; em produção, a leitura exige cruzamento de fontes de fontes e validação de cobertura antes da decisão.
+**Limitação:** dados simulados; em produção, a leitura exige cruzamento de fontes e validação de cobertura antes da decisão.
 
 ## O que eu aprendi / ensino aqui
-Window function para share sem subquery repetida, variação em pontos percentuais (não confundir com %) e leitura de concentração de mercado.
+Window function para participação sem subquery repetida e variação em pontos percentuais, sem confundir com percentual simples.
