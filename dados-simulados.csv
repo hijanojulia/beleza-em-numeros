@@ -1,91 +1,91 @@
 mes,categoria,marca,vendas_mil,preco_medio
-2026-07,Hardware,Marca A,280.7,662.8
-2026-07,Hardware,Marca B,246.6,1019.3
-2026-07,Hardware,Marca C,155.7,615.61
-2026-07,Hardware,Marca D,126.3,793.08
-2026-07,Hardware,Outras,90.0,696.45
-2026-07,Consoles,Marca A,205.0,990.0
-2026-07,Consoles,Marca B,175.7,1052.9
-2026-07,Consoles,Marca C,118.1,695.33
-2026-07,Consoles,Marca D,91.7,677.4
-2026-07,Consoles,Outras,66.1,841.01
-2026-07,Periféricos,Marca A,129.7,727.43
-2026-07,Periféricos,Marca B,116.2,822.18
-2026-07,Periféricos,Marca C,75.0,786.62
-2026-07,Periféricos,Marca D,59.4,915.78
-2026-07,Periféricos,Outras,42.3,927.55
-2026-08,Hardware,Marca A,309.3,776.85
-2026-08,Hardware,Marca B,240.4,703.52
-2026-08,Hardware,Marca C,174.5,1053.22
-2026-08,Hardware,Marca D,125.8,698.77
-2026-08,Hardware,Outras,87.5,967.11
-2026-08,Consoles,Marca A,217.4,947.77
-2026-08,Consoles,Marca B,173.1,891.79
-2026-08,Consoles,Marca C,124.8,889.36
-2026-08,Consoles,Marca D,92.6,890.25
-2026-08,Consoles,Outras,65.1,862.16
-2026-08,Periféricos,Marca A,139.2,963.63
-2026-08,Periféricos,Marca B,110.0,792.46
-2026-08,Periféricos,Marca C,79.7,735.0
-2026-08,Periféricos,Marca D,58.5,1119.09
-2026-08,Periféricos,Outras,40.8,1024.29
-2026-09,Hardware,Marca A,304.2,789.72
-2026-09,Hardware,Marca B,243.1,955.52
-2026-09,Hardware,Marca C,185.8,992.8
-2026-09,Hardware,Marca D,125.0,766.78
-2026-09,Hardware,Outras,89.3,815.57
-2026-09,Consoles,Marca A,221.6,646.01
-2026-09,Consoles,Marca B,171.8,939.49
-2026-09,Consoles,Marca C,132.7,974.29
-2026-09,Consoles,Marca D,90.2,878.54
-2026-09,Consoles,Outras,64.2,794.32
-2026-09,Periféricos,Marca A,148.3,730.85
-2026-09,Periféricos,Marca B,112.3,781.29
-2026-09,Periféricos,Marca C,83.4,937.66
-2026-09,Periféricos,Marca D,58.2,852.25
-2026-09,Periféricos,Outras,41.4,930.38
-2026-10,Hardware,Marca A,338.0,832.27
-2026-10,Hardware,Marca B,239.3,835.65
-2026-10,Hardware,Marca C,187.7,589.52
-2026-10,Hardware,Marca D,122.2,670.5
-2026-10,Hardware,Outras,87.0,687.01
-2026-10,Consoles,Marca A,239.1,1083.86
-2026-10,Consoles,Marca B,173.0,982.75
-2026-10,Consoles,Marca C,137.7,813.02
-2026-10,Consoles,Marca D,89.0,788.97
-2026-10,Consoles,Outras,63.4,539.08
-2026-10,Periféricos,Marca A,157.0,892.79
-2026-10,Periféricos,Marca B,111.3,589.71
-2026-10,Periféricos,Marca C,90.8,754.69
-2026-10,Periféricos,Marca D,58.9,853.93
-2026-10,Periféricos,Outras,41.6,806.92
-2026-11,Hardware,Marca A,345.6,882.27
-2026-11,Hardware,Marca B,241.0,1094.65
-2026-11,Hardware,Marca C,209.1,914.24
-2026-11,Hardware,Marca D,128.7,636.02
-2026-11,Hardware,Outras,83.6,683.22
-2026-11,Consoles,Marca A,252.8,602.2
-2026-11,Consoles,Marca B,175.5,810.0
-2026-11,Consoles,Marca C,144.1,667.2
-2026-11,Consoles,Marca D,90.8,1000.86
-2026-11,Consoles,Outras,63.6,1374.5
-2026-11,Periféricos,Marca A,166.0,671.88
-2026-11,Periféricos,Marca B,107.2,898.19
-2026-11,Periféricos,Marca C,94.4,775.24
-2026-11,Periféricos,Marca D,57.6,824.66
-2026-11,Periféricos,Outras,40.4,878.27
-2026-12,Hardware,Marca A,371.4,663.58
-2026-12,Hardware,Marca B,230.1,762.46
-2026-12,Hardware,Marca C,217.1,1168.23
-2026-12,Hardware,Marca D,124.5,1026.89
-2026-12,Hardware,Outras,82.0,636.71
-2026-12,Consoles,Marca A,263.9,719.46
-2026-12,Consoles,Marca B,179.2,702.15
-2026-12,Consoles,Marca C,159.6,687.47
-2026-12,Consoles,Marca D,91.4,919.29
-2026-12,Consoles,Outras,59.6,842.66
-2026-12,Periféricos,Marca A,171.6,930.29
-2026-12,Periféricos,Marca B,110.1,629.39
-2026-12,Periféricos,Marca C,98.8,881.07
-2026-12,Periféricos,Marca D,59.8,878.8
-2026-12,Periféricos,Outras,38.5,901.45
+2026-07,Beleza e Cuidados,Marca A,150.9,254.79
+2026-07,Beleza e Cuidados,Marca B,138.5,151.93
+2026-07,Beleza e Cuidados,Marca C,103.4,150.99
+2026-07,Beleza e Cuidados,Marca D,78.9,176.92
+2026-07,Beleza e Cuidados,Outras,52.8,78.4
+2026-07,Moda Feminina,Marca A,182.4,174.7
+2026-07,Moda Feminina,Marca B,160.8,172.49
+2026-07,Moda Feminina,Marca C,121.1,205.47
+2026-07,Moda Feminina,Marca D,93.0,168.86
+2026-07,Moda Feminina,Outras,60.8,217.71
+2026-07,Casa e Decoração,Marca A,108.3,96.71
+2026-07,Casa e Decoração,Marca B,99.6,143.12
+2026-07,Casa e Decoração,Marca C,73.1,135.23
+2026-07,Casa e Decoração,Marca D,56.5,114.37
+2026-07,Casa e Decoração,Outras,36.9,182.02
+2026-08,Beleza e Cuidados,Marca A,162.2,167.18
+2026-08,Beleza e Cuidados,Marca B,132.8,201.17
+2026-08,Beleza e Cuidados,Marca C,110.8,163.5
+2026-08,Beleza e Cuidados,Marca D,78.7,237.36
+2026-08,Beleza e Cuidados,Outras,51.5,135.26
+2026-08,Moda Feminina,Marca A,188.2,193.62
+2026-08,Moda Feminina,Marca B,161.7,109.35
+2026-08,Moda Feminina,Marca C,126.5,133.9
+2026-08,Moda Feminina,Marca D,88.1,186.95
+2026-08,Moda Feminina,Outras,61.3,139.37
+2026-08,Casa e Decoração,Marca A,119.7,225.21
+2026-08,Casa e Decoração,Marca B,99.8,202.09
+2026-08,Casa e Decoração,Marca C,81.4,106.74
+2026-08,Casa e Decoração,Marca D,57.6,213.15
+2026-08,Casa e Decoração,Outras,36.4,199.09
+2026-09,Beleza e Cuidados,Marca A,167.3,222.98
+2026-09,Beleza e Cuidados,Marca B,133.1,179.0
+2026-09,Beleza e Cuidados,Marca C,115.4,131.81
+2026-09,Beleza e Cuidados,Marca D,78.5,174.23
+2026-09,Beleza e Cuidados,Outras,51.8,151.3
+2026-09,Moda Feminina,Marca A,201.6,213.29
+2026-09,Moda Feminina,Marca B,157.0,214.76
+2026-09,Moda Feminina,Marca C,137.9,278.51
+2026-09,Moda Feminina,Marca D,88.1,228.57
+2026-09,Moda Feminina,Outras,60.8,174.84
+2026-09,Casa e Decoração,Marca A,120.4,249.15
+2026-09,Casa e Decoração,Marca B,95.7,211.18
+2026-09,Casa e Decoração,Marca C,86.0,92.02
+2026-09,Casa e Decoração,Marca D,56.3,107.99
+2026-09,Casa e Decoração,Outras,37.7,263.29
+2026-10,Beleza e Cuidados,Marca A,184.4,82.2
+2026-10,Beleza e Cuidados,Marca B,132.1,218.69
+2026-10,Beleza e Cuidados,Marca C,124.0,203.17
+2026-10,Beleza e Cuidados,Marca D,76.0,196.34
+2026-10,Beleza e Cuidados,Outras,50.9,168.79
+2026-10,Moda Feminina,Marca A,204.8,201.3
+2026-10,Moda Feminina,Marca B,157.7,174.89
+2026-10,Moda Feminina,Marca C,140.4,109.33
+2026-10,Moda Feminina,Marca D,89.6,246.35
+2026-10,Moda Feminina,Outras,59.4,100.82
+2026-10,Casa e Decoração,Marca A,133.0,209.16
+2026-10,Casa e Decoração,Marca B,101.7,183.44
+2026-10,Casa e Decoração,Marca C,87.0,100.38
+2026-10,Casa e Decoração,Marca D,57.9,321.32
+2026-10,Casa e Decoração,Outras,36.6,144.41
+2026-11,Beleza e Cuidados,Marca A,188.7,134.33
+2026-11,Beleza e Cuidados,Marca B,132.0,160.76
+2026-11,Beleza e Cuidados,Marca C,126.3,240.22
+2026-11,Beleza e Cuidados,Marca D,76.7,230.54
+2026-11,Beleza e Cuidados,Outras,49.9,198.03
+2026-11,Moda Feminina,Marca A,209.4,100.25
+2026-11,Moda Feminina,Marca B,158.2,147.54
+2026-11,Moda Feminina,Marca C,149.3,209.83
+2026-11,Moda Feminina,Marca D,92.3,224.65
+2026-11,Moda Feminina,Outras,60.2,173.86
+2026-11,Casa e Decoração,Marca A,134.4,139.76
+2026-11,Casa e Decoração,Marca B,96.0,117.86
+2026-11,Casa e Decoração,Marca C,91.0,174.91
+2026-11,Casa e Decoração,Marca D,56.3,161.36
+2026-11,Casa e Decoração,Outras,35.4,176.02
+2026-12,Beleza e Cuidados,Marca A,196.9,239.65
+2026-12,Beleza e Cuidados,Marca B,133.1,144.6
+2026-12,Beleza e Cuidados,Marca C,129.7,290.58
+2026-12,Beleza e Cuidados,Marca D,77.2,280.73
+2026-12,Beleza e Cuidados,Outras,51.8,135.01
+2026-12,Moda Feminina,Marca A,231.7,205.2
+2026-12,Moda Feminina,Marca B,156.1,209.8
+2026-12,Moda Feminina,Marca C,155.0,189.58
+2026-12,Moda Feminina,Marca D,86.5,170.9
+2026-12,Moda Feminina,Outras,57.5,186.93
+2026-12,Casa e Decoração,Marca A,141.9,214.02
+2026-12,Casa e Decoração,Marca B,97.8,196.98
+2026-12,Casa e Decoração,Marca C,96.8,185.11
+2026-12,Casa e Decoração,Marca D,55.1,170.95
+2026-12,Casa e Decoração,Outras,36.0,201.34

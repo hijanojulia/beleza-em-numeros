@@ -39,17 +39,17 @@ SQL analítico · window functions · modelagem de base · dashboards · storyte
 
 ## Evidência (base simulada deste repositório)
 
-Base: `dados-simulados.csv` — 6 meses × 3 categorias × 5 marcas. Consultas em `consultas.sql`.
+Base: `dados-simulados.csv` — 6 meses × 3 categorias (Beleza e Cuidados, Moda Feminina, Casa e Decoração) × 5 marcas. Categorias propositalmente distantes de qualquer empregador: o objetivo é demonstrar método, não reproduzir contexto interno. Consultas em `consultas.sql`.
 
 | Marca | Variação de share jul→dez |
 |---|---|
-| Marca A | **+4,64 p.p.** |
-| Marca C | +3,43 p.p. |
-| Outras | −2,05 p.p. |
-| Marca D | −1,81 p.p. |
-| Marca B | **−4,21 p.p.** |
+| Marca A | **+4,39 p.p.** |
+| Marca C | +2,78 p.p. |
+| Outras | −1,39 p.p. |
+| Marca D | −2,21 p.p. |
+| Marca B | **−3,57 p.p.** |
 
-**Insight:** o mercado está concentrando — A e C ganham juntas 8,07 p.p., quase tudo vindo de B. A pergunta de reunião deixa de ser “quem ganhou?” e vira “o que A e C fizeram em preço e sortimento que B não fez?”.
+**Insight:** o mercado está concentrando — A e C ganham juntas 7,17 p.p., quase tudo vindo de B. A pergunta de reunião deixa de ser “quem ganhou?” e vira “o que A e C fizeram em preço e sortimento que B não fez?”.
 
 **Limitação:** dados simulados; em produção, a leitura exige triangulação de fontes e validação de cobertura antes da decisão.
 
